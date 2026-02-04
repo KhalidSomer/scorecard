@@ -1,0 +1,128 @@
+@font-face {
+    font-family: 'Digital7';
+    src: url('https://cdn.jsdelivr.net/gh/lzxb/vue-digital-time/src/assets/fonts/digital-7.ttf') format('truetype');
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Verdana', sans-serif;
+    background-color: #E6EFEE;
+    /* Light background from the left side of screenshot */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 99vh;
+}
+
+.card {
+    background-color: #1B244A;
+    padding: 40px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-around;
+    width: 500px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+}
+
+h3 {
+    color: #EEEEEE;
+    font-size: 40px;
+    margin-bottom: 20px;
+    margin-top: 0;
+    font-weight: 700;
+}
+
+.score-box {
+    background-color: #000000;
+    width: 150px;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+    border-radius: 5px;
+}
+
+.score {
+    color: #F94F6D;
+    font-family: 'Digital7', 'Consolas', monospace;
+    /* Fallback to monospace if font fails */
+    font-size: 90px;
+    line-height: 90px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+button {
+    background: none;
+    border: 2px solid #9AABD8;
+    color: #9AABD8;
+    font-family: 'Verdana', sans-serif;
+    /* Keep font consistent with design labels if needed, or stick to digital theme? Screenshot has standard font buttons */
+    /* Screenshot buttons look like [ +1 ] [ +2 ] [ +3 ] square-ish */
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s, color 0.2s;
+}
+
+#reset-button {
+    margin-top: 20px;
+    background-color: #1B244A;
+    color: #EEEEEE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s, color 0.2s;
+}
+
+#save-button {
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: #1B244A;
+    color: #EEEEEE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s, color 0.2s;
+}
+
+#load-button {
+    margin-top: 20px;
+    margin-left: 20px;
+    background-color: #1B244A;
+    color: #EEEEEE;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background 0.2s, color 0.2s;
+}
+
+/* Specific fallback for font */
+@font-face {
+    font-family: 'CursedTimer';
+    src: local('CursedTimer'), url('https://fonts.cdnfonts.com/s/15892/CursedTimerUlil-Aznm.woff') format('woff');
+}
+
+/* Overwrite font if Digital7 is not preferred, or add it as secondary */
+/* The design uses a segmented font. */
